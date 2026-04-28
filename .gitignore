@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cached datasets (not source-of-truth)
+data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Frontend
+kj-tracker/node_modules/
+kj-tracker/dist/
