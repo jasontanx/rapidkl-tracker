@@ -95,7 +95,7 @@ def main() -> None:
 
     stations = load_stations()
     lookup = build_lookup(stations)
-    result = aggregate_od(month_df, hubs=HUBS, lookup=lookup)
+    result = aggregate_od(month_df, hubs=HUBS, lookup=lookup, max_origins_per_day=20)
     print(f"[INFO] Dropped {result['_meta']['dropped_unknown_origins']:,} rows for unknown origins (likely MRT/Monorail/KTM)")
 
     run_self_checks(result)

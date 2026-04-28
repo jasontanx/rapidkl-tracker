@@ -64,3 +64,26 @@ def test_zero_arrivals_date_emits_empty_origins():
     day2 = result["KJ15"]["dates"]["2026-03-02"]
     assert day2["total_arrivals"] == 0
     assert day2["origins"] == []
+
+
+def test_max_origins_per_day_caps_emitted_origins():
+    df = _df([
+        ("2026-03-01", "Taman Jaya", "KL Sentral", 100),
+        ("2026-03-01", "Kelana Jaya", "KL Sentral", 300),
+    ])
+    df["date"] = pd.to_datetime(df["date"])
+    result = aggregate_od(df, hubs=HUBS, lookup=build_lookup(STATIONS), max_origins_per_day=1)
+    day1 = result["KJ15"]["dates"]["2026-03-01"]
+    assert len(day1["origins"]) == 1
+    assert day1["origins"][0]["station_id"] == "KJ25"  # higher volume kept
+    assert day1["total_arrivals"] == 400  # totals still reflect all rows, not just kept origins
+
+
+def test_max_origins_per_day_default_is_unlimited():
+    df = _df([
+        ("2026-03-01", "Taman Jaya", "KL Sentral", 100),
+        ("2026-03-01", "Kelana Jaya", "KL Sentral", 300),
+    ])
+    df["date"] = pd.to_datetime(df["date"])
+    result = aggregate_od(df, hubs=HUBS, lookup=build_lookup(STATIONS))
+    assert len(result["KJ15"]["dates"]["2026-03-01"]["origins"]) == 2

@@ -12,10 +12,12 @@ HUB_NAMES = {
 }
 
 
-def aggregate_od(df: pd.DataFrame, hubs: list[str], lookup: StationLookup) -> dict:
+def aggregate_od(df: pd.DataFrame, hubs: list[str], lookup: StationLookup, max_origins_per_day: int | None = None) -> dict:
     """Group OD rows into {hub_id: {hub_name, dates: {YYYY-MM-DD: {total_arrivals, origins[]}}}}.
 
     df columns expected: date (datetime64), origin (str), destination (str), ridership (int).
+    max_origins_per_day caps the origins[] list per hub per date (highest-volume kept).
+    total_arrivals always reflects ALL rows for the day, not just kept origins.
     """
     df = df.copy()
     df["origin_canonical"] = df["origin"].apply(lambda x: canonicalize(str(x), lookup))
@@ -37,7 +39,10 @@ def aggregate_od(df: pd.DataFrame, hubs: list[str], lookup: StationLookup) -> di
         for d in all_dates:
             day_rows = hub_rows[hub_rows["date_str"] == d]
             origins = []
-            for _, row in day_rows.sort_values("ridership", ascending=False).iterrows():
+            sorted_rows = day_rows.sort_values("ridership", ascending=False)
+            if max_origins_per_day is not None:
+                sorted_rows = sorted_rows.head(max_origins_per_day)
+            for _, row in sorted_rows.iterrows():
                 if row["ridership"] > 0:
                     rec = lookup.get_record(row["origin_canonical"])
                     origins.append({
