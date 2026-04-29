@@ -15,3 +15,7 @@ data/
 # Frontend
 kj-tracker/node_modules/
 kj-tracker/dist/
+
+# macOS resource forks
+__MACOSX/
+.DS_Store
