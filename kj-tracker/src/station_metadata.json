@@ -1,0 +1,343 @@
+{
+  "KJ1": {
+    "id": "KJ1",
+    "name": "GOMBAK",
+    "clean_name": "Gombak",
+    "lat": 3.231793,
+    "lon": 101.724427,
+    "interchanges": []
+  },
+  "KJ2": {
+    "id": "KJ2",
+    "name": "TAMAN MELATI",
+    "clean_name": "Taman Melati",
+    "lat": 3.219558,
+    "lon": 101.72197,
+    "interchanges": []
+  },
+  "KJ3": {
+    "id": "KJ3",
+    "name": "WANGSA MAJU",
+    "clean_name": "Wangsa Maju",
+    "lat": 3.205751,
+    "lon": 101.731796,
+    "interchanges": []
+  },
+  "KJ4": {
+    "id": "KJ4",
+    "name": "SRI RAMPAI",
+    "clean_name": "Sri Rampai",
+    "lat": 3.199176,
+    "lon": 101.73747,
+    "interchanges": []
+  },
+  "KJ5": {
+    "id": "KJ5",
+    "name": "SETIAWANGSA",
+    "clean_name": "Setiawangsa",
+    "lat": 3.17576,
+    "lon": 101.73584,
+    "interchanges": []
+  },
+  "KJ6": {
+    "id": "KJ6",
+    "name": "JELATEK",
+    "clean_name": "Jelatek",
+    "lat": 3.167204,
+    "lon": 101.735344,
+    "interchanges": []
+  },
+  "KJ7": {
+    "id": "KJ7",
+    "name": "DATO' KERAMAT",
+    "clean_name": "Dato' Keramat",
+    "lat": 3.16509,
+    "lon": 101.73184,
+    "interchanges": []
+  },
+  "KJ8": {
+    "id": "KJ8",
+    "name": "DAMAI",
+    "clean_name": "Damai",
+    "lat": 3.164406,
+    "lon": 101.724489,
+    "interchanges": []
+  },
+  "KJ9": {
+    "id": "KJ9",
+    "name": "AMPANG PARK",
+    "clean_name": "Ampang Park",
+    "lat": 3.159894,
+    "lon": 101.719017,
+    "interchanges": [
+      {
+        "id": "PY",
+        "name": "Putrajaya Line",
+        "color": "#FFCD00"
+      }
+    ]
+  },
+  "KJ10": {
+    "id": "KJ10",
+    "name": "KLCC",
+    "clean_name": "Klcc",
+    "lat": 3.158935,
+    "lon": 101.713287,
+    "interchanges": []
+  },
+  "KJ11": {
+    "id": "KJ11",
+    "name": "KAMPUNG BARU - CBP COOPBANK PERTAMA",
+    "clean_name": "Kampung Baru",
+    "lat": 3.161386,
+    "lon": 101.706608,
+    "interchanges": []
+  },
+  "KJ12": {
+    "id": "KJ12",
+    "name": "DANG WANGI",
+    "clean_name": "Dang Wangi",
+    "lat": 3.156942,
+    "lon": 101.701975,
+    "interchanges": []
+  },
+  "KJ13": {
+    "id": "KJ13",
+    "name": "MASJID JAMEK",
+    "clean_name": "Masjid Jamek",
+    "lat": 3.149714,
+    "lon": 101.696815,
+    "interchanges": [
+      {
+        "id": "AG",
+        "name": "Ampang Line",
+        "color": "#e57200"
+      },
+      {
+        "id": "SP",
+        "name": "Sri Petaling Line",
+        "color": "#76232f"
+      }
+    ]
+  },
+  "KJ14": {
+    "id": "KJ14",
+    "name": "PASAR SENI",
+    "clean_name": "Pasar Seni",
+    "lat": 3.142439,
+    "lon": 101.69531,
+    "interchanges": [
+      {
+        "id": "KG",
+        "name": "Kajang Line",
+        "color": "#047940"
+      }
+    ]
+  },
+  "KJ15": {
+    "id": "KJ15",
+    "name": "KL SENTRAL - REDONE",
+    "clean_name": "Kl Sentral",
+    "lat": 3.13442,
+    "lon": 101.68625,
+    "interchanges": [
+      {
+        "id": "ERL",
+        "name": "KLIA Ekspres/Transit",
+        "color": "#662288"
+      },
+      {
+        "id": "KTM",
+        "name": "KTM Komuter",
+        "color": "#003399"
+      },
+      {
+        "id": "MR",
+        "name": "KL Monorail",
+        "color": "#84bd00"
+      }
+    ]
+  },
+  "KJ16": {
+    "id": "KJ16",
+    "name": "BANK RAKYAT BANGSAR",
+    "clean_name": "Bank Rakyat Bangsar",
+    "lat": 3.127588,
+    "lon": 101.679062,
+    "interchanges": []
+  },
+  "KJ17": {
+    "id": "KJ17",
+    "name": "ABDULLAH HUKUM",
+    "clean_name": "Abdullah Hukum",
+    "lat": 3.118735,
+    "lon": 101.672897,
+    "interchanges": []
+  },
+  "KJ18": {
+    "id": "KJ18",
+    "name": "KERINCHI",
+    "clean_name": "Kerinchi",
+    "lat": 3.115506,
+    "lon": 101.668572,
+    "interchanges": []
+  },
+  "KJ19": {
+    "id": "KJ19",
+    "name": "UNIVERSITI",
+    "clean_name": "Universiti",
+    "lat": 3.114616,
+    "lon": 101.661639,
+    "interchanges": []
+  },
+  "KJ20": {
+    "id": "KJ20",
+    "name": "TAMAN JAYA",
+    "clean_name": "Taman Jaya",
+    "lat": 3.104086,
+    "lon": 101.645248,
+    "interchanges": []
+  },
+  "KJ21": {
+    "id": "KJ21",
+    "name": "ASIA JAYA",
+    "clean_name": "Asia Jaya",
+    "lat": 3.104343,
+    "lon": 101.637695,
+    "interchanges": []
+  },
+  "KJ22": {
+    "id": "KJ22",
+    "name": "TAMAN PARAMOUNT",
+    "clean_name": "Taman Paramount",
+    "lat": 3.104716,
+    "lon": 101.623192,
+    "interchanges": []
+  },
+  "KJ23": {
+    "id": "KJ23",
+    "name": "TAMAN BAHAGIA",
+    "clean_name": "Taman Bahagia",
+    "lat": 3.11079,
+    "lon": 101.612856,
+    "interchanges": []
+  },
+  "KJ24": {
+    "id": "KJ24",
+    "name": "KELANA JAYA",
+    "clean_name": "Kelana Jaya",
+    "lat": 3.112497,
+    "lon": 101.6043,
+    "interchanges": []
+  },
+  "KJ25": {
+    "id": "KJ25",
+    "name": "LEMBAH SUBANG",
+    "clean_name": "Lembah Subang",
+    "lat": 3.112094,
+    "lon": 101.591034,
+    "interchanges": []
+  },
+  "KJ26": {
+    "id": "KJ26",
+    "name": "ARA DAMANSARA",
+    "clean_name": "Ara Damansara",
+    "lat": 3.108643,
+    "lon": 101.586372,
+    "interchanges": []
+  },
+  "KJ27": {
+    "id": "KJ27",
+    "name": "CGC GLENMARIE",
+    "clean_name": "Cgc Glenmarie",
+    "lat": 3.094732,
+    "lon": 101.590622,
+    "interchanges": []
+  },
+  "KJ28": {
+    "id": "KJ28",
+    "name": "SUBANG JAYA",
+    "clean_name": "Subang Jaya",
+    "lat": 3.08466,
+    "lon": 101.588127,
+    "interchanges": []
+  },
+  "KJ29": {
+    "id": "KJ29",
+    "name": "SS 15",
+    "clean_name": "Ss 15",
+    "lat": 3.075972,
+    "lon": 101.585983,
+    "interchanges": []
+  },
+  "KJ30": {
+    "id": "KJ30",
+    "name": "SS 18",
+    "clean_name": "Ss 18",
+    "lat": 3.067182,
+    "lon": 101.585945,
+    "interchanges": []
+  },
+  "KJ31": {
+    "id": "KJ31",
+    "name": "USJ 7",
+    "clean_name": "Usj 7",
+    "lat": 3.054956,
+    "lon": 101.592194,
+    "interchanges": []
+  },
+  "KJ32": {
+    "id": "KJ32",
+    "name": "TAIPAN",
+    "clean_name": "Taipan",
+    "lat": 3.04815,
+    "lon": 101.590233,
+    "interchanges": []
+  },
+  "KJ33": {
+    "id": "KJ33",
+    "name": "WAWASAN",
+    "clean_name": "Wawasan",
+    "lat": 3.035062,
+    "lon": 101.588348,
+    "interchanges": []
+  },
+  "KJ34": {
+    "id": "KJ34",
+    "name": "USJ 21",
+    "clean_name": "Usj 21",
+    "lat": 3.029881,
+    "lon": 101.581711,
+    "interchanges": []
+  },
+  "KJ35": {
+    "id": "KJ35",
+    "name": "ALAM MEGAH",
+    "clean_name": "Alam Megah",
+    "lat": 3.023151,
+    "lon": 101.572029,
+    "interchanges": []
+  },
+  "KJ36": {
+    "id": "KJ36",
+    "name": "SUBANG ALAM",
+    "clean_name": "Subang Alam",
+    "lat": 3.009421,
+    "lon": 101.572281,
+    "interchanges": []
+  },
+  "KJ37": {
+    "id": "KJ37",
+    "name": "PUTRA HEIGHTS",
+    "clean_name": "Putra Heights",
+    "lat": 2.996227,
+    "lon": 101.575462,
+    "interchanges": [
+      {
+        "id": "SP",
+        "name": "Sri Petaling Line",
+        "color": "#76232f"
+      }
+    ]
+  }
+}
